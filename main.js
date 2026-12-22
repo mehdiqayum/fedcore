@@ -166,7 +166,7 @@
     durood: {
       name: 'Durood Qayum',
       role: 'Founder',
-      photo: 'Durood_Qayum.jpg',
+      photo: 'Durood_Qayum_Pic.jpg',
       bio: 'With over 7 years of experience in government contracting and project execution, Durood Qayum has successfully managed and delivered more than 70 federal government contracts across multiple sectors. Known for his leadership, reliability, and strategic execution, he has earned recognition from various government contracting offices for ensuring smooth and efficient project delivery. His expertise includes contract management, operational planning, compliance coordination, and building long-term relationships with federal agencies and partners.',
       linkedin: 'https://www.linkedin.com/in/durood-qayum?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app',
       email: 'durood@fedcore.org'
@@ -174,7 +174,7 @@
     mehdi: {
       name: 'Mehdi Qayum',
       role: 'Co-Founder',
-      photo: 'Mehdi_Qayum.jpeg',
+      photo: 'Mehdi_Qayum.png',
       bio: 'Mehdi Qayum brings extensive experience in electronic procurement, contracting, and international trade, with a strong background in supporting successful government contracting operations. Throughout his career, he has helped contracting firms secure an average of 20 contracts annually by developing strategic and highly tailored proposals based on end-user requirements. He is widely recognized by contracting offices for his analytical approach, attention to detail, and ability to craft competitive offers that align with project objectives and procurement standards.',
       linkedin: 'https://www.linkedin.com/in/mehdi-qayum-014546232?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app',
       email: 'mehdi@fedcore.org'
