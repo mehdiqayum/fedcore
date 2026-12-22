@@ -174,7 +174,7 @@
     mehdi: {
       name: 'Mehdi Qayum',
       role: 'Co-Founder',
-      photo: 'Mehdi_Qayum.png',
+      photo: 'Mehdi_Qayum_Pic.png',
       bio: 'Mehdi Qayum brings extensive experience in electronic procurement, contracting, and international trade, with a strong background in supporting successful government contracting operations. Throughout his career, he has helped contracting firms secure an average of 20 contracts annually by developing strategic and highly tailored proposals based on end-user requirements. He is widely recognized by contracting offices for his analytical approach, attention to detail, and ability to craft competitive offers that align with project objectives and procurement standards.',
       linkedin: 'https://www.linkedin.com/in/mehdi-qayum-014546232?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app',
       email: 'mehdi@fedcore.org'
